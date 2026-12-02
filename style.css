@@ -1,0 +1,14 @@
+body{font-family:system-ui,sans-serif;background:#f3f6fa;margin:0;color:#1f2d3d}
+main{max-width:760px;margin:0 auto;padding:20px}
+h1{color:#1f3b63}
+.info{color:#555}
+.q{background:#fff;border-radius:10px;padding:14px 16px;margin:12px 0;box-shadow:0 1px 3px #0002}
+.q h3{margin:0 0 8px;font-size:1.05rem}
+.q label{display:block;padding:4px 0;cursor:pointer}
+textarea{width:100%;min-height:90px;box-sizing:border-box;padding:8px;font:inherit}
+button{background:#1f3b63;color:#fff;border:0;padding:12px 22px;border-radius:8px;font-size:1rem;cursor:pointer}
+.ok{background:#e6f6ea}
+.bad{background:#fdeaea}
+.model{background:#eef3fb;padding:8px 10px;border-radius:6px;margin-top:8px}
+.score{font-size:1.4rem;font-weight:bold}
+select{font:inherit;margin-left:6px}
